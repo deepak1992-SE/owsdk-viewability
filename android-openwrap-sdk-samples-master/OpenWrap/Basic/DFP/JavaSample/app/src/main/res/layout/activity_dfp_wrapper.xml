@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true"
+    tools:context=".DFPBannerActivity">
+
+    <include
+        layout="@layout/toolbar"
+        android:id="@+id/include_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- ── Article content area ─────────────────────────────────────── -->
+    <ScrollView
+        android:id="@+id/article_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- ── Hero / article header ───────────────────────────── -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:background="#3F51B5"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/article_category"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentTop="true"
+                    android:background="#FF4081"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:paddingTop="3dp"
+                    android:paddingBottom="3dp"
+                    android:text="MOBILE ADVERTISING"
+                    android:textColor="#FFFFFF"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.1" />
+
+                <TextView
+                    android:id="@+id/article_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/article_category"
+                    android:layout_marginTop="8dp"
+                    android:text="OpenWrap SDK Drives Higher Viewability Rates in Mobile Advertising"
+                    android:textColor="#FFFFFF"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:lineSpacingExtra="2dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:text="SDK Team · April 16, 2026 · 4 min read"
+                    android:textColor="#BBDEFB"
+                    android:textSize="11sp" />
+            </RelativeLayout>
+
+            <!-- ── Slot 1: 320×50 banner (top of article) ─────────── -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ADVERTISEMENT"
+                android:textSize="9sp"
+                android:textColor="#9E9E9E"
+                android:gravity="center"
+                android:paddingTop="8dp"
+                android:paddingBottom="2dp"
+                android:letterSpacing="0.15" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:background="#F5F5F5"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp">
+
+                <com.pubmatic.sdk.openwrap.banner.POBBannerView
+                    android:id="@+id/banner"
+                    android:layout_width="320dp"
+                    android:layout_height="50dp" />
+            </LinearLayout>
+
+            <!-- ── Article section 1 ───────────────────────────────── -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Key Findings"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#212121"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Mobile advertising viewability has become the primary metric performance DSPs use to evaluate inventory quality. According to the MRC Viewable Ad Impression Measurement Guidelines, a display ad is considered viewable when at least 50% of its pixels remain on-screen for a minimum of one continuous second post-render.\n\nOpenWrap SDK's new measurement capability evaluates every served impression against these MRC thresholds in real time, building a reliable historical signal that travels with the next bid request."
+                    android:textSize="14sp"
+                    android:textColor="#424242"
+                    android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+
+            <!-- ── Slot 2: 300×250 MREC — hk-2026-dk-APP ──────────── -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ADVERTISEMENT"
+                android:textSize="9sp"
+                android:textColor="#9E9E9E"
+                android:gravity="center"
+                android:paddingBottom="2dp"
+                android:letterSpacing="0.15" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:background="#F5F5F5"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp">
+
+                <com.pubmatic.sdk.openwrap.banner.POBBannerView
+                    android:id="@+id/banner_mrec_1"
+                    android:layout_width="300dp"
+                    android:layout_height="250dp" />
+            </LinearLayout>
+
+            <!-- ── Article section 2 ───────────────────────────────── -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="How imp.metric Works"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#212121"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="By passing historical viewability rates in the imp.metric field of the OpenRTB bid request, publishers signal inventory quality directly to demand-side platforms. Performance DSPs actively consume this signal to optimise bid prices and campaign delivery on high-viewability placements.\n\nThe metric object carries three fields: type (&quot;viewability&quot;), a fractional value between 0.0 and 1.0 representing the historical rate, and a vendor identifier indicating the measurement source."
+                    android:textSize="14sp"
+                    android:textColor="#424242"
+                    android:lineSpacingExtra="4dp" />
+
+                <!-- imp.metric code snippet -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="#ECEFF1"
+                    android:fontFamily="monospace"
+                    android:padding="12dp"
+                    android:text="imp.metric: [\n  {\n    &quot;type&quot;: &quot;viewability&quot;,\n    &quot;value&quot;: 0.8750,\n    &quot;vendor&quot;: &quot;EXCHANGE&quot;\n  }\n]"
+                    android:textColor="#37474F"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- ── Slot 3: 300×250 MREC — hk-2026-dk-APP-1 ────────── -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ADVERTISEMENT"
+                android:textSize="9sp"
+                android:textColor="#9E9E9E"
+                android:gravity="center"
+                android:paddingBottom="2dp"
+                android:letterSpacing="0.15" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:background="#F5F5F5"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp">
+
+                <com.pubmatic.sdk.openwrap.banner.POBBannerView
+                    android:id="@+id/banner_mrec_2"
+                    android:layout_width="300dp"
+                    android:layout_height="250dp" />
+            </LinearLayout>
+
+            <!-- ── Article section 3 ───────────────────────────────── -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="MRC Measurement in Practice"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#212121"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="For every impression event, the SDK captures the ad view's global visible rectangle and compares it to the total ad area. If the pixel coverage ratio meets or exceeds 50%, a one-second timer begins. After one second the coverage is re-evaluated; if the ad remained sufficiently visible throughout, the impression is counted as viewable.\n\nResults are stored in a local SQLite database via Room, keyed per ad-unit path. On the next ad request for that slot, the cumulative viewability rate is read from the DB and injected into the bid request."
+                    android:textSize="14sp"
+                    android:textColor="#424242"
+                    android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+
+            <!-- ── Slot 4: 300×250 MREC — hk-2026-dk-APP-2 ────────── -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ADVERTISEMENT"
+                android:textSize="9sp"
+                android:textColor="#9E9E9E"
+                android:gravity="center"
+                android:paddingBottom="2dp"
+                android:letterSpacing="0.15" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:background="#F5F5F5"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp">
+
+                <com.pubmatic.sdk.openwrap.banner.POBBannerView
+                    android:id="@+id/banner_mrec_3"
+                    android:layout_width="300dp"
+                    android:layout_height="250dp" />
+            </LinearLayout>
+
+            <!-- ── Article section 4 ───────────────────────────────── -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Industry Impact"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#212121"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Publishers that consistently report high viewability rates see meaningful CPM uplift from performance buyers. By making this signal available natively in the SDK — without requiring third-party measurement vendors — PubMatic enables app publishers of all sizes to compete on inventory quality, not just scale.\n\nEarly benchmarks show that slots with a reported viewability rate above 70% command a 15–25% CPM premium on average across PubMatic's exchange, with the largest gains seen on MREC placements within editorial content."
+                    android:textSize="14sp"
+                    android:textColor="#424242"
+                    android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+
+            <!-- ── Article conclusion ──────────────────────────────── -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:paddingBottom="24dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="With viewability data now flowing through the OpenWrap SDK bid pipeline, publishers can expect improved CPM rates and higher fill from performance-focused buyers. The combination of MRC-compliant measurement and real-time bid request enrichment via imp.metric represents a significant leap forward for PubMatic's SDK inventory quality initiative."
+                    android:textSize="14sp"
+                    android:textColor="#424242"
+                    android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- ── OW_ORTB log panel (fixed at bottom) ──────────────────────── -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:orientation="vertical"
+        android:background="#ECEFF1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="28dp"
+            android:orientation="horizontal"
+            android:background="#3F51B5"
+            android:paddingStart="12dp"
+            android:paddingEnd="8dp"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="OW_ORTB  ·  imp.metric log"
+                android:textColor="#FFFFFF"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btn_simulate"
+                android:layout_width="wrap_content"
+                android:layout_height="22dp"
+                android:text="▶ Simulate"
+                android:textSize="10sp"
+                android:textColor="#FFFFFF"
+                android:background="@android:color/transparent"
+                android:padding="0dp"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btn_clear_logs"
+                android:layout_width="wrap_content"
+                android:layout_height="22dp"
+                android:text="Clear"
+                android:textSize="10sp"
+                android:textColor="#FFFFFF"
+                android:background="@android:color/transparent"
+                android:padding="0dp" />
+        </LinearLayout>
+
+        <ScrollView
+            android:id="@+id/log_scroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/ad_event_logs"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:textSize="10sp"
+                android:textColor="#37474F"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:paddingTop="4dp"
+                android:hint="Waiting for bid requests…"
+                android:maxLines="500"
+                android:singleLine="false" />
+        </ScrollView>
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temp Office files
+~$*.xlsx
+~$*.pptx
+~$*.docx
+
+# Old pitch version
+OW_SDK_Viewability_Pitch_v2.pptx
+
+# Sensitive publisher data (raw CSVs)
+*.csv
+
+# Reference PDFs (not project artifacts)
+Levers_to_improve_spend.pdf
+MRC-Viewable-Ad-Impression-Measurement-Guideline.pdf
+"Test and debug your integration.pdf"
+
+# Claude internal config
+.claude/
